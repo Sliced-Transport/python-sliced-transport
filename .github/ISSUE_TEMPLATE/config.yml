@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://sliced-transport.github.io/python-sliced-transport/
+    about: Guides, examples and the API reference

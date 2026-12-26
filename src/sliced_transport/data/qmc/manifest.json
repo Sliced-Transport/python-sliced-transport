@@ -1,0 +1,1389 @@
+{
+ "format": 1,
+ "generator": "scripts/gen_qmc_sets.py",
+ "generator_version": 1,
+ "reference": "K. Nguyen, N. Bariletto, N. Ho. Quasi-Monte Carlo for 3D Sliced Wasserstein. ICLR 2024. arXiv:2309.11713",
+ "environment": {
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "python": "3.11.4"
+ },
+ "layout": "<method>.npz holds float64 arrays 'd{d}_L{L}' of shape (L, d), unit rows; sha256 of the C-order little-endian float64 bytes",
+ "sets": [
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 16,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "0ddd7a46c3a91ce9f1cd9df487748c6475a5f57b390441aab537e164094936b7"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 32,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "25aa869260906e23788aef4fc8fbadb53bd5b6724f4a286f4190ce9da9a6aff1"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 64,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "b1a1bc1b4ec18b520bc79b890d3dc503956f0d85f79cad2c640ad7dfece562fa"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 128,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "9e7bde228044c2bcc9c87506a5a6279a71da82904ce4252621436bb0a12606d7"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 256,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "5fe3bf81fb128d15c7e2fcc2d09fed9b2214a93e9960196d9a488d99eb414a9d"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 512,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "d76e09f845f625bfc16fb545db3a27a0ccba87d376bee8e474678a4ebb8f4228"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 1024,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "a51fb271af3fcf75a270c32e73fd80e4f0fb37c99085cc488be416af4bf1faaa"
+  },
+  {
+   "method": "gaussian_sobol",
+   "d": 3,
+   "L": 2048,
+   "file": "gaussian_sobol.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "b46bb3caa53d159e874b481f38f3ec066e35532f34e3872acc866d7dd2039851"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 16,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "dd75b5af7f48a85e924cbc810c7542a5841f416fdeed9576eae3e9987ae467cd"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 32,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "8cb8ffeddf58118b02a758437bd0c4fb990feb09319a8b56a4d9b3fab41b83f8"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 64,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "fcc5d611c6330793dae8af79a1f51b325c9bc4e923ead81ab155720e9e6c2aab"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 128,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "2fa16efefaab1b63e088c74aee158fe50f3eb50f7fff09dd99bcbcb3a304af00"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 256,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "7afce55420db0c6f0852c7f3b57c96725516ff7ef4d4d4790056d3b22c246879"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 512,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "7393d06a89da9ebf9ea4752c2c46f9b55b40cc913f87a59f717b82e12a22a761"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 1024,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "531cac80f0d1144694b2974b9bbadfcfcf8d4ef854a7aabe7dc110537517d290"
+  },
+  {
+   "method": "gaussian_halton",
+   "d": 3,
+   "L": 2048,
+   "file": "gaussian_halton.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "cdc3d994fe949b1a713f069617555e665890393354ed1d03f89a50b0922be5bc"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 16,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "d6f0964cc988d9f83273607e59f0e967a5b505edc7955baa5ed4991bf24777b2"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 32,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "e9cda647933d537a0f97c2bc947be59fad07bd431bfc43f577704a2cecb31862"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 64,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "f1e0bf8e0a91aeb268278e8901e6123ec18b3c30e47965c2070021241d5ba5aa"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 128,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "b676fd93e168e41796215f3fe852ff9243ca546944c0b090f7ee737acba1c75c"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 256,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "95704ca1c0f0701526d73e2aec5fa47eb4da55325da45b2d33ceded93c299525"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 512,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "43f1616e69ef9bc03c046689bc03df3ede556b54b6f209e1bcce27d883ca8cd8"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 1024,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "64041c1b272b38c0a31fdb043b6dfd9b82bd31b7a0369a3146280f01b7be4350"
+  },
+  {
+   "method": "equal_area_sobol",
+   "d": 3,
+   "L": 2048,
+   "file": "equal_area_sobol.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "b56613f7207c83d7810bb478f902e28f570ec41fc7dc84c7b0780021277efec6"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 16,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "57b719badbb0f88c53023d22c73b7790bf23a64e03ed786a70f58f87e5108f0e"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 32,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "fec91ee005b398a9aacebf72a50da6c25fd4483592fc52caa65ae3a954e2b37e"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 64,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "4cfa236e7ba4280d92faf2e6620cbe511c5ff27ac6ae89d209020c1cda851c6c"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 128,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "978fb1209a65778649e7ec86fcbeff74981cbba1854e759e5ebdaafd8a6b8b9c"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 256,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "60acbe70cb5ad1e9798bb88c6cbc0732b30d706ad5da10d3f81cfbcbefac07e5"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 512,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "cb2fdc58413e359f64c4fe3b400b0d8ad58eaeab5df8fcf529a484f386e6837b"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 1024,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "29175e26cfff57b40bfac9a950f1b286cd5ebcd13cdd5ccf35dd2643089adef5"
+  },
+  {
+   "method": "equal_area_halton",
+   "d": 3,
+   "L": 2048,
+   "file": "equal_area_halton.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "b48b1dc142c83d2ce663c8c212bf2ab406e6d3f418a6153b97594d5ce4e956a5"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 16,
+   "file": "spiral.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "ca78bd3eaec2b7e5aadcd004030b02bd7151c7093392abe9268665d0e46a5154"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 32,
+   "file": "spiral.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "f2b6c459be059991d42519e1c50bc14ccd3f7bcbdb80fc658b18c1e763281ced"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 64,
+   "file": "spiral.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "c3aa7e4eaaa83788fef56884968969a73d77ed85a4fc0786070dd49ccf4a4733"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 128,
+   "file": "spiral.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "ee480917c326190ee69bb3d53edd47223a96edbb29fc8f67cc1e2394f9dbde50"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 256,
+   "file": "spiral.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "33d5f71230a60c27e678f5aab8cb8b13cd23ddb300c1c3e758a9448afb686772"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 512,
+   "file": "spiral.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "c0ac85116c0c647403397130d8380679bcafa11f2a4aa3df0f611733bc605d9d"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 1024,
+   "file": "spiral.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "506c12d17e72ff4751226579f4ab7be5731891306d1bf9cc9ca8a17f149346f6"
+  },
+  {
+   "method": "spiral",
+   "d": 3,
+   "L": 2048,
+   "file": "spiral.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {},
+   "sha256": "a750dc539f36011d0dcc3f23f9c2fb8a7678052e254f9bc25b41cd6801d10aaf"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 16,
+   "file": "distance.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "ceb984e5370626068f9047793c1db0ee58f974df709dee524f983a00e50f71be"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 32,
+   "file": "distance.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "116b028149b527ba1cda60b7df820e2f6719ac2823803fb1fff36800ae2b570c"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 64,
+   "file": "distance.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "aac973039d7d1743d576daf91d90788915619cdd00a31e0ccfa4c4c47a311b69"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 128,
+   "file": "distance.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "9426cd2adc10d88f7158ebea88edfe55171911c0650c03e7ea461ee52b14bbdf"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 256,
+   "file": "distance.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "01eeeb543f4d4731d49eb05cf7eb8c5957eb526195fc970f3eed40320f18fa86"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 512,
+   "file": "distance.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "244c8ffd45bf1ade920185fbf6e05023d567a1064b59600790f66025e37d0778"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 1024,
+   "file": "distance.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "91217ed07294cc83215e06d0718848290314d74a51f435ebc9556bed1aaa9531"
+  },
+  {
+   "method": "distance",
+   "d": 3,
+   "L": 2048,
+   "file": "distance.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "0abadf90bc2cbb604af24828238f50b34e96574a45759cbb57fa5654107784bb"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d3_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "dbec898589ecab5c1173706e21c19ba29091ca8b74a3dfc94b78fff743ed659b"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d3_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "fab5e8aed94cb0bf6242561cffe27a0cc8a310be56701cb8c5563c528fb560ab"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d3_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "593879893556202f9a0295359953d557a249b4c7756c4d77469b4fb126d61c60"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d3_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "928cd953b1b29145ad432832946875433ec9fdf099ae7591f01e3ceb9a0199e7"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d3_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "273e4ed71f23ef93ab7f9c6491fb06744b439126d664b00fe1ae817231a82450"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d3_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "a76bac9265c5b1a3ce46729773652cef62fb5e078750a1f5acac23cbf3c4cb25"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d3_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "4a5ffa8d5a81c679fe79a69f7a318493690f6b19612146aa82b5559915076bb5"
+  },
+  {
+   "method": "coulomb",
+   "d": 3,
+   "L": 2048,
+   "file": "coulomb.npz",
+   "key": "d3_L2048",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "spiral"
+   },
+   "sha256": "c9369b90eca355cd3f61f5775f31185b64b4547b4940a93c08153e13b02a7554"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d4_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "be56d81302337cfe6f591df39d581de10d24d630de73e852b6b0d5934de40bb7"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d4_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "4f27b3c1e0f2fc3f59c5fc26dc42ae26f039fa1ba90089db88e04890d72bad1c"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d4_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "b108f9d82b3c88d645f1f1baa749fab6273f111573ee31eb578de1455494e5b0"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d4_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "7f65768528db32224996a74bb84ba535b5f70202967afb075f82f2e0e7382c3e"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d4_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "9281bc2384a239f1711b84843a2027438150cbe6b05b221dbf7127d7b0888a5e"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d4_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "23e940614d721099759e7bb6d3e5aa4d087cdb1d2f8bddcf4f9bf68edaab2508"
+  },
+  {
+   "method": "coulomb",
+   "d": 4,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d4_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "17d78c36ae5438455f1fdb902ad334fba57edac8669af0e0ccd8da066a6ed277"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d5_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "17a1754407fdf56a4a0709d6394965b4e5bd3836cddd477a705e547b79186be7"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d5_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "1bab691125665d338e6c238a4f9cfb25bf3d87a76a270bdf5805ef837de98238"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d5_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "57f05d5e6026650cf2b92e4b44977c283c1e005573184b5fa4b16ec382311d4f"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d5_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "ff76a01e58165698fa0cb1160da7451d8b1556fc238c3967df98e2f2c81a4959"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d5_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "c67724c43abc6ac10d4a374267e3233d24e95d96fc11a1a2cbc20c079f5d522d"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d5_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "6be065241f1d6069e821ba7653a12959a5066a348dc21c476e6baa6e8ae175b9"
+  },
+  {
+   "method": "coulomb",
+   "d": 5,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d5_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "806541609cd158ed0d4d28cc68616930f35cc9c355d4ed6502f961d78fa5e0b4"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d6_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "dae589fa9caf45e42365c3decfb44273df9ce989ee2f4858ad1e671702226e75"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d6_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "b7209dbc83490d8e8d2266ab6390a343ac4f692898252397f61611eefb75cf90"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d6_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "fd3105440d6afd85865ae2015501893a2d63e644a901d6fea3a123701e52fce2"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d6_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "a9d0bbd062536f00c201df017aac15c27ee43ad79ca1901931af913bdec5d40c"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d6_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "655b36ba5b1c3c316cbddab3339ccfe61db4885107c3ef7e2cb94456a1e30ccb"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d6_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "8176873b6c0baf8c0b5c6a65bbad6090f10d17d522bbe877cd0d107a8ec2bcfe"
+  },
+  {
+   "method": "coulomb",
+   "d": 6,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d6_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "06abfde73d64441b354a2899692821980bc820112887a48f33906f34b0b0f97d"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d8_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "fe014e4569628942af9698ed740136512762c379f4b7891a878339ae1da702fb"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d8_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "c3322f2de4c92e75a599e46441a335f7286091a4614728eb38d593c69eef182d"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d8_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "8852af1e1effa93464eca990fd99d97737b7a2af03640c4e8a93b7e1493f9306"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d8_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "3e0d01e482af5a0a4fd8f9dd1481c4262e15a05745032583ed7fc027ec2a3c84"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d8_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "1ab8b42b0c20e56a85519a5c470e42cec98ba23b17b08e8c08fa982f7b65a819"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d8_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "77d5cca73c483f31b89defee68085fdfd9fc0777f106b3d76ece083705e9f720"
+  },
+  {
+   "method": "coulomb",
+   "d": 8,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d8_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "228599134f20c6607fc81101c59a54208e8b4670093aa35cb5cbfd749aae04d1"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d10_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "a429e1a796eb00aea4fd58a5acc655542cd875b3bb4074e3bd9b01f9855341dc"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d10_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "8bd84d1062babb0d7fa900d911e48f433cd87ba1e787006bf22f4986330f8fc4"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d10_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "0f6d23589b11f46a025a02eabc88cc8db0d72cac052e6ae9453bb4ade1dcd434"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d10_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "68999347537cbf9c26fd23d0be694df55f5642c3ec966c577811344e636076b2"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d10_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "6f536135889aa46535c4fed09663d20bca8d48baa174561c5cc0ee9bf0f284d4"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d10_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "a3728b19f76fd2b7f25f5d6c0ad8f0a45ae995720dd4ccb51ed080d52df37deb"
+  },
+  {
+   "method": "coulomb",
+   "d": 10,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d10_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "c90b58886bc2db0282e9153f98d10a387358e7339c6dd238187263806fed41f1"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d16_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "1d240f8038a834214d0a2112a5acebd7a1640f58766d31bdc9b50d81f8eedf17"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d16_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "d5904583fd2813f86ee12d0bb98160480c57873db1ac86bcc68fdaf81f08840c"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d16_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "9584d73c7d8bb20d6465bac63bd0ca7e5acdc2d0c3173db7347da01ae3cbc3e0"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d16_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "b9d51db67a076d292389ed9041428fcef09865e5b9d66a640b0429383af5fd24"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d16_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "7730ad3457f19c3dec60dce697e3534f00243f94fde7544594607a7f9b7d7509"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d16_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "d25fd656c5068051f293b2e44a4927267d2bba3c51a2e73d37b1738455ad9fe4"
+  },
+  {
+   "method": "coulomb",
+   "d": 16,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d16_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "85c530d3cbe805fb919ce9efb4a4319658cc61025510ee78a157eb3bac2b22b6"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 16,
+   "file": "coulomb.npz",
+   "key": "d32_L16",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "81e6e184961845f28199f2eefa93ca591fe11e2881e9a63e9283c6fd7e23f50b"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 32,
+   "file": "coulomb.npz",
+   "key": "d32_L32",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "c400b5697df74cf46cbb78a317542a65b6f0b0516342f420ab30eda36545ff1a"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 64,
+   "file": "coulomb.npz",
+   "key": "d32_L64",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "63290ce589a5f7046d010b4eb6d6df719cb2c5cbf5e7f12b796337686dd5e20c"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 128,
+   "file": "coulomb.npz",
+   "key": "d32_L128",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "5f9a99790ed6131b8c0396945872e503d6dad183f9398752df3992987fd1c87f"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 256,
+   "file": "coulomb.npz",
+   "key": "d32_L256",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "0f86bac5e2bdf59628d588e05a714dec904a3ae0464807575a8e23d872fdf0c8"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 512,
+   "file": "coulomb.npz",
+   "key": "d32_L512",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "dfa096160607992faae1b1d241a09d4e0c96dff27b07678b4d37debf77e36e7f"
+  },
+  {
+   "method": "coulomb",
+   "d": 32,
+   "L": 1024,
+   "file": "coulomb.npz",
+   "key": "d32_L1024",
+   "dtype": "float64",
+   "options": {
+    "metric": "euclidean",
+    "n_iter": 2000,
+    "lr": 1.0,
+    "init": "gaussian_sobol"
+   },
+   "sha256": "a922029c089143ee98d3a6f18def9342b073617a7be62496987d2fc51299b721"
+  }
+ ]
+}

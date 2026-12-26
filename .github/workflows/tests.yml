@@ -1,0 +1,141 @@
+name: tests
+
+# Pushes and pull requests: style, and the full tests on Linux with one Python version.
+# Started by hand (Actions > tests > Run workflow), before a release: every system, Python version and the oldest dependencies.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+  PYTHONUTF8: "1"
+
+jobs:
+  lint:
+    name: lint (ruff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "ruff>=0.6"
+      - run: ruff check --output-format=github .
+      - run: python scripts/make_code_map.py --check
+
+  numpy-only:
+    # NumPy + POT only: verifies that torch and jax stay optional
+    if: github.event_name == 'workflow_dispatch'
+    name: numpy-only / ${{ matrix.run.os }} / py${{ matrix.run.python }}
+    runs-on: ${{ matrix.run.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        run:
+          - {os: ubuntu-latest, python: "3.10"}
+          - {os: ubuntu-latest, python: "3.13"}
+          - {os: windows-latest, python: "3.10"}
+          - {os: windows-latest, python: "3.13"}
+          - {os: macos-latest, python: "3.10"}
+          - {os: macos-latest, python: "3.13"}
+          - {os: ubuntu-latest, python: "3.11"}
+          - {os: ubuntu-latest, python: "3.12"}
+          - {os: ubuntu-latest, python: "3.14"}
+          - {os: windows-latest, python: "3.14"}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.run.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install package with test extras only
+        run: python -m pip install ".[test]"
+      - name: Check that torch and jax are not installed nor imported
+        shell: python
+        run: |
+          import importlib.util, sys
+          import sliced_transport as st
+          for mod in ("torch", "jax"):
+              assert importlib.util.find_spec(mod) is None, f"{mod} must not be installed in this job"
+              assert mod not in sys.modules, f"importing sliced_transport imported {mod}"
+          print("sliced_transport", st.__version__, "imports with numpy only")
+      - name: Run tests
+        run: python -m pytest -ra -n auto
+
+  full:
+    # torch (CPU) + jax (CPU) + POT
+    name: full / ${{ matrix.run.os }} / py${{ matrix.run.python }}
+    runs-on: ${{ matrix.run.os }}
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        # the same ten as above by hand, one otherwise
+        run: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '[{"os":"ubuntu-latest","python":"3.10"},{"os":"ubuntu-latest","python":"3.13"},{"os":"windows-latest","python":"3.10"},{"os":"windows-latest","python":"3.13"},{"os":"macos-latest","python":"3.10"},{"os":"macos-latest","python":"3.13"},{"os":"ubuntu-latest","python":"3.11"},{"os":"ubuntu-latest","python":"3.12"},{"os":"ubuntu-latest","python":"3.14"},{"os":"windows-latest","python":"3.14"}]' || '[{"os":"ubuntu-latest","python":"3.12"}]') }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.run.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install CPU-only torch (Linux / Windows)
+        if: runner.os != 'macOS'
+        run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Install package with torch, jax and test extras
+        run: python -m pip install ".[torch,jax,test]"
+      - name: Show versions
+        run: python -c "import numpy, torch, jax, ot; print('numpy', numpy.__version__, 'torch', torch.__version__, 'jax', jax.__version__, 'pot', ot.__version__)"
+      - name: Run tests
+        # one process on Linux: torch and jax need about 3 GB each time, and small runners have 8 GB
+        run: python -m pytest -ra -n ${{ runner.os == 'Linux' && 1 || 2 }} --cov=sliced_transport --cov-report=term --cov-report=xml
+      - name: Upload coverage report
+        if: matrix.run.os == 'ubuntu-latest' && matrix.run.python == '3.12'
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-xml
+          path: coverage.xml
+
+  minimum:
+    # the lower bounds of pyproject.toml
+    if: github.event_name == 'workflow_dispatch'
+    name: minimum versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.10"
+      - run: python -m pip install "torch==2.1.*" --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install ".[test]" "numpy==1.24.*" "scipy==1.10.*" "jax==0.4.27" "jaxlib==0.4.27" "pot==0.9.6.post1"
+      - run: python -m pytest -ra -n 1
+
+  package:
+    if: github.event_name == 'workflow_dispatch'
+    name: build sdist + wheel
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - name: Test the wheel in a clean environment, without the source folder
+        run: |
+          python -m venv /tmp/wheeltest
+          /tmp/wheeltest/bin/pip install dist/*.whl
+          cp tests/check_wheel.py /tmp && cd /tmp && /tmp/wheeltest/bin/python check_wheel.py

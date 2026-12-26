@@ -1,0 +1,62 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+.python-version
+
+# Build / packaging
+build/
+dist/
+wheelhouse/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.so
+*.pyd
+
+# Coverage / test reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+junit*.xml
+
+# Documentation build
+docs/_build/
+docs/api/generated/
+docs/examples/
+
+# Outputs of examples and benchmarks (regenerate with the scripts)
+# example outputs: keep the full-run PNG figures shown in the READMEs
+examples/**/outputs/**
+!examples/**/outputs/
+!examples/**/outputs/*.png
+!examples/**/outputs/*.gif
+examples/**/outputs/*_quick*
+examples/**/outputs/quick/
+benchmarks/results/
+*.prof
+
+# Editors / OS
+.vscode/
+.claude/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

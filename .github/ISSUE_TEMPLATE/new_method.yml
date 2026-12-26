@@ -1,0 +1,30 @@
+name: Suggest a method
+description: A paper, a method or an option that PST should have
+labels: [enhancement]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper
+      description: Title and link, if there is one.
+  - type: textarea
+    id: method
+    attributes:
+      label: What does it do, and who would use it?
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Existing code
+      description: A link, and its license.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to add it yourself?
+      options:
+        - "Yes"
+        - "Yes, with some help"
+        - "No"
+    validations:
+      required: true

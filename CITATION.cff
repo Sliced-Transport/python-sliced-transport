@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PST: Python Sliced Transport"
+abstract: >-
+  A library of sliced optimal transport methods with one common design in
+  NumPy, PyTorch and JAX. A method consists of a projection, a one-dimensional
+  solver and a reducer that combines the projections, and each of them can be
+  changed separately. Every projection gives both a distance and a transport
+  plan.
+authors:
+  - family-names: "Nguyen"
+    given-names: "Khai"
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/sliced-transport/python-sliced-transport"
+url: "https://sliced-transport.github.io/python-sliced-transport/"
+keywords:
+  - sliced optimal transport
+  - optimal transport
+  - domain adaptation
+  - automatic differentiation
+  - sliced Wasserstein
+  - circular optimal transport
+  - Python
+  - PyTorch
+  - JAX
+  - NumPy

@@ -1,0 +1,4 @@
+{#- The website has one light theme. -#}
+{% extends "!base.html" %}
+{% block site_meta %}{{ super() | replace('content="light dark"', 'content="light"') }}{% endblock %}
+{% block body %}<script>document.body.dataset.theme = "light";</script>{% endblock %}

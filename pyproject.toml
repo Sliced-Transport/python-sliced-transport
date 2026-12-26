@@ -1,0 +1,145 @@
+[build-system]
+# PEP 639 license metadata (license = "MIT", license-files) needs hatchling >= 1.27
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sliced-transport"
+dynamic = ["version"]
+description = "Exact 1D and sliced optimal transport (line and circle) for NumPy, PyTorch and JAX"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.10"
+authors = [{ name = "Khai Nguyen" }]
+keywords = [
+    "sliced optimal transport",
+    "optimal transport",
+    "sliced wasserstein",
+    "wasserstein distance",
+    "circular optimal transport",
+    "pytorch",
+    "jax",
+    "numpy",
+    "autodiff",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.1"]
+jax = ["jax>=0.4.27"]  # jax.tree_util.register_dataclass
+all = ["sliced-transport[torch,jax]"]
+test = ["pytest>=7.4", "pytest-cov>=4.1", "pytest-xdist>=3.5", "pot>=0.9.6"]
+docs = [
+    "sphinx>=7.2",
+    "furo>=2025.9",
+    "myst-parser>=2.0",
+    "myst-nb>=1.1",  # renders docs/tutorials/*.ipynb from stored outputs (never executed)
+    "sphinx-copybutton>=0.5",
+]
+dev = [
+    "sliced-transport[test,docs]",
+    "ruff>=0.6",
+    "build>=1.0",
+    "twine>=5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/sliced-transport/python-sliced-transport"
+Documentation = "https://sliced-transport.github.io/python-sliced-transport/"
+Repository = "https://github.com/sliced-transport/python-sliced-transport"
+Issues = "https://github.com/sliced-transport/python-sliced-transport/issues"
+Changelog = "https://github.com/sliced-transport/python-sliced-transport/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/sliced_transport/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sliced_transport"]
+
+# docs/ is there for the tests; the website is built from the repository, with examples/.
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/docs",
+    "/README.md",
+    "/AGENTS.md",
+    "/LICENSE",
+    "/THIRD_PARTY_NOTICES.md",
+    "/CHANGELOG.md",
+    "/CITATION.cff",
+    "/pyproject.toml",
+]
+exclude = ["/docs/_build", "/docs/dev", "/docs/api/generated", "/docs/_static/gallery", "**/*.gif", "**/__pycache__"]
+
+[tool.pytest.ini_options]
+faulthandler_timeout = 600        # print where a test hangs
+# tests use the source folder; CI also checks the wheel (tests/check_wheel.py)
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+xfail_strict = true
+
+[tool.coverage.run]
+source = ["sliced_transport"]
+branch = true
+
+[tool.coverage.paths]
+source = ["src/sliced_transport", "*/site-packages/sliced_transport"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+exclude_also = [
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+    "\\.\\.\\.$",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["docs/_build", "paper"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes
+    "I",    # isort
+    "B",    # bugbear
+    "UP",   # pyupgrade
+    "NPY",  # numpy-specific
+]
+ignore = [
+    "E731",  # short lambdas for costs
+    "E741",  # ambiguous names (l, I) are common in math code
+    "B905",  # zip(strict=...): shapes are validated explicitly where it matters
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011", "B023", "E402", "E501", "E702"]
+"scripts/**" = ["E402"]
+"benchmarks/**" = ["E402", "B023", "E501"]
+"examples/**" = ["E402", "B023", "E501"]
+"*.ipynb" = ["E501", "E702", "B023"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["sliced_transport"]

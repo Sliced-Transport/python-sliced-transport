@@ -1,0 +1,26 @@
+name: Report a bug
+description: Something fails, or gives a wrong result
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code that shows the problem
+      description: As short as possible, with random data if you can. Add the full error message.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: PST (`sliced_transport.__version__`), Python, NumPy, and PyTorch or JAX if you use them. Your system, and CPU or GPU.
+    validations:
+      required: true

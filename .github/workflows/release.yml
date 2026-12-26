@@ -1,0 +1,92 @@
+name: release
+
+# PyPI: publish when a GitHub release is published (tag vX.Y.Z).
+# TestPyPI: run manually (Actions tab -> release -> Run workflow).
+# Both use Trusted Publishing (OIDC): no API tokens are stored in the repository.
+# One-time setup on pypi.org / test.pypi.org: add a trusted publisher with
+#   owner/repo = sliced-transport/python-sliced-transport, workflow = release.yml,
+#   environment = pypi (resp. testpypi).
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: build distributions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install build twine
+      - name: Use absolute addresses for the logo, since PyPI has no access to the files
+        run: sed -i 's#"docs/_static/#"https://raw.githubusercontent.com/sliced-transport/python-sliced-transport/main/docs/_static/#g' README.md
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - name: Test the wheel in a clean environment, without the source folder
+        run: |
+          python -m venv /tmp/wheeltest
+          /tmp/wheeltest/bin/pip install dist/*.whl
+          cp tests/check_wheel.py /tmp && cd /tmp && /tmp/wheeltest/bin/python check_wheel.py
+      - name: Check that the tag matches the package version
+        if: github.event_name == 'release'
+        shell: python
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          import glob, os, re
+          tag = os.environ["TAG"].removeprefix("v")
+          wheel = os.path.basename(glob.glob("dist/*.whl")[0])
+          version = re.match(r"sliced_transport-([^-]+)-", wheel).group(1)
+          assert version == tag, f"tag v{tag} does not match the package version {version}"
+          print("version", version)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+
+  publish-pypi:
+    name: publish to PyPI
+    if: github.event_name == 'release'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/sliced-transport/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086  # v1.14.3
+
+  publish-testpypi:
+    name: publish to TestPyPI
+    if: github.event_name == 'workflow_dispatch'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: testpypi
+      url: https://test.pypi.org/project/sliced-transport/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086  # v1.14.3
+        with:
+          repository-url: https://test.pypi.org/legacy/
+          # TestPyPI rejects re-uploads of an existing version; dev versions
+          # (0.1.0.devN) can be bumped for repeated dry runs
+          skip-existing: true

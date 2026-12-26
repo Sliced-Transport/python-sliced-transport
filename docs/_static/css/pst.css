@@ -1,0 +1,43 @@
+/* PST: the light theme, the cards of the examples gallery and the tables, on top of Furo */
+.theme-toggle-container { display: none !important; }
+.sidebar-logo { width: 200px; }
+footer .copyright { font-size: 85%; margin-top: 0; }
+
+.gallery { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+.gallery figure { width: 196px; margin: 0; padding: 10px; border: 1px solid #ddd; border-radius: 6px;
+  background: #fff; text-align: center; }
+.gallery figure:hover { border-color: #500000; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2); }
+.gallery figure img { width: 174px; height: 130px; object-fit: contain; }
+.gallery figcaption p { font-size: 90%; margin: 8px 0 0; font-style: normal; }
+.gallery .headerlink { display: none; }
+/* the whole card is the link of its title */
+.gallery figure { position: relative; }
+.gallery figcaption a.internal::after { content: ""; position: absolute; inset: 0; }
+.gallery + p { margin-top: -8px; }
+
+/* tables: wrap the text instead of scrolling; names are never cut, so a very wide table still scrolls */
+table.docutils td code, table.docutils th code { white-space: normal; overflow-wrap: normal; }
+table.docutils td { vertical-align: top; }
+
+/* citations: [1] in the text, as in the list of references */
+a.footnote-reference { vertical-align: baseline; position: static; line-height: inherit; font-size: inherit; }
+.footnote-reference .fn-bracket { display: inline !important; }
+
+/* the copy button is visible when the keyboard reaches it */
+button.copybtn:focus-visible { opacity: 1; outline: 2px solid #1f6fb4; }
+
+/* wide formulas scroll inside their own box */
+div.math { overflow-x: auto; overflow-y: hidden; }
+
+@media screen and (max-width: 768px) {
+  table.docutils td, table.docutils th { padding: 6px 8px; }
+  .gallery { gap: 8px; }
+  .gallery figure { width: calc(50% - 4px); box-sizing: border-box; padding: 6px; }
+  .gallery figure img { width: 100%; height: 110px; }
+}
+
+/* on paper, long lines of code and wide tables are wrapped or shown, not cut */
+@media print {
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .table-wrapper.container { overflow-x: visible; }
+}
