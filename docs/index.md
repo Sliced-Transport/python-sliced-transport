@@ -1,5 +1,10 @@
 # PST: Python Sliced Transport
 
+[![Tests](https://github.com/sliced-transport/python-sliced-transport/actions/workflows/tests.yml/badge.svg)](https://github.com/sliced-transport/python-sliced-transport/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/sliced-transport.svg)](https://pypi.org/project/sliced-transport/)
+[![Python](https://img.shields.io/pypi/pyversions/sliced-transport.svg)](https://pypi.org/project/sliced-transport/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/sliced-transport/python-sliced-transport/blob/main/LICENSE)
+
 Distances and matchings between point clouds, images, mixtures and data streams, by sliced optimal transport. PST works
 with **NumPy**, **PyTorch** and **JAX**.
 
@@ -292,6 +297,7 @@ benchmarks
 design
 Find your way in the code <code_map>
 changelog
+privacy
 GitHub <https://github.com/sliced-transport/python-sliced-transport>
 Author's website <https://khainb.com/>
 ```

@@ -41,3 +41,12 @@ div.math { overflow-x: auto; overflow-y: hidden; }
   pre { white-space: pre-wrap; overflow-wrap: anywhere; }
   .table-wrapper.container { overflow-x: visible; }
 }
+
+.visits-notice { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 90; max-width: 620px; margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px 16px; border: 1px solid #ccc;
+  border-radius: 6px; background: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); font-size: 90%; }
+.visits-notice p { flex: 1 1 320px; margin: 0; }
+.visits-notice button, .visits-change { padding: 5px 16px; border: 1px solid #1f6fb4; border-radius: 4px; background: #fff;
+  color: #1f6fb4; font: inherit; cursor: pointer; }
+.visits-notice button:hover, .visits-change:hover { background: #eef4fa; }
+@media print { .visits-notice { display: none; } }

@@ -93,6 +93,7 @@ html_title = "PST: Sliced Optimal Transport in Python"
 html_baseurl = "https://sliced-transport.github.io/python-sliced-transport/"
 html_static_path = ["_static"]
 html_css_files = ["css/pst.css"]
+html_js_files = [("js/visits.js", {"defer": "defer"})]
 html_show_copyright = False
 html_logo = "_static/pst-logo.svg"
 html_favicon = "_static/pst-favicon.svg"
